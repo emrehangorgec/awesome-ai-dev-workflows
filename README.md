@@ -248,6 +248,7 @@ Running several agents at once, worktrees, subagents and task handoffs.
 * 🛠️ [Container Use](https://github.com/dagger/container-use): Isolated container and git branch per agent, so several can work in parallel.
 * 🛠️ [Claude Squad](https://github.com/smtg-ai/claude-squad): Manages multiple terminal agents in separate worktrees.
 * 🛠️ [Vibe Kanban](https://github.com/BloopAI/vibe-kanban): Kanban board that dispatches tasks to coding agents.
+* 🛠️ [ProPR](https://propr.dev/): Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 * 📘 [Claude Code subagents](https://code.claude.com/docs/en/sub-agents): Specialized agents with their own context and tool permissions.
 * 📘 [Parallel sessions with git worktrees](https://code.claude.com/docs/en/common-workflows): Common workflows including worktree based parallel work.
 * 📝 [Building effective agents](https://www.anthropic.com/research/building-effective-agents): Anthropic on workflow patterns versus autonomous agents.
