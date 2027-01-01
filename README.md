@@ -194,6 +194,7 @@ Investigating failed builds, repairing PRs and improving pipeline speed and cost
 * 🧩 [CI Doctor](https://github.com/githubnext/agentics/blob/main/docs/ci-doctor.md): Investigates failing workflow runs.
 * 🧩 [CI Coach](https://github.com/githubnext/agentics/blob/main/docs/ci-coach.md): Suggests speed and cost improvements for CI.
 * 🧩 [PR Fix](https://github.com/githubnext/agentics/blob/main/docs/pr-fix.md): Analyzes failing checks on a pull request and pushes a proposed fix to its branch.
+* 🛠️ [Zipline MCP server](https://zipline.fast/docs/mcp) `$`: Lets agents find failed GitHub Actions jobs on Zipline's runners, read their logs and rerun them.
 
 ## Operate: infrastructure and incidents
 
